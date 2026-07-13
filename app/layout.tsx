@@ -14,7 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Danyal Ahmad — AI Engineer & React Native Developer',
+  title: 'Danyal Ahmad  AI Engineer & React Native Developer',
   description:
     'Portfolio of Danyal Ahmad, an AI Engineer & React Native Developer building AI-powered applications and intelligent software solutions.',
   generator: 'v0.app',

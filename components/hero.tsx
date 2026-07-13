@@ -58,7 +58,7 @@ export function Hero() {
 
             <div className="flex items-center gap-2">
               <a
-                href="https://linkedin.com/in/danyalahmad"
+                href="https://www.linkedin.com/in/danyal-ahmad-3a409a2a5/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn profile"
