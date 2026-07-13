@@ -21,8 +21,8 @@ const contactInfo = [
   {
     icon: LinkedInIcon,
     label: 'LinkedIn',
-    value: 'linkedin.com/in/danyalahmad',
-    href: 'https://linkedin.com/in/danyalahmad',
+    value: 'https://www.linkedin.com/in/danyal-ahmad-3a409a2a5/',
+    href: 'https://www.linkedin.com/in/danyal-ahmad-3a409a2a5/',
   },
 ]
 
